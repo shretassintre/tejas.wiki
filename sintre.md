@@ -1,7 +1,7 @@
 # shreyas
 |sl.no|name |division|
 |-----|-----|--------|
-|1|shreyas|
+|1|shreyas|B|
 ## sintre
 my surname
 ### 281004
